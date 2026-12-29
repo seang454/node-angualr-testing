@@ -19,7 +19,7 @@ export class LayoutComponent implements OnDestroy {
 
   constructor(
     protected themeService: NbThemeService,
-    private authenticationService: AuthenticationService,
+    public authenticationService: AuthenticationService,
     private menuService: NbMenuService,
   ) {
     this.themeService.getJsTheme()
